@@ -1,0 +1,6 @@
+model,val_AP,test_AP,test_log_loss,test_top100_hits
+Historical rate (category x region),0.41431,0.51146,0.67681,63
+Logistic regression,0.48221,0.56564,0.67051,97
+Logistic regression + buyer rate,0.48723,0.57444,0.66475,95
+Neural network,0.49151,0.57601,0.66448,86
+Neural network + buyer rate,0.50034,0.58768,0.66281,92
